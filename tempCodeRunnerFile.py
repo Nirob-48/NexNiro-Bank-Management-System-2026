@@ -1,1 +1,0 @@
-login_button=Button(button_frame,text="Login",width=10,font=("Arial",15,"bold"),fg="#f5f7fa",bg="#0272d4",command=show_login,activebackground="#f5f7fa",activeforeground="#080807"
