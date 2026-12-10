@@ -35,19 +35,16 @@ class Account:
             "account type" : self.account_type,
             "password" :self.password
           }
-        
+
         
 def load_account():
-    if os.path.exists(filename): 
-        try:
-            with open(filename, "r") as f:
-                return json.loads(f.read())
-        except (json.JSONDecodeError):  # if file has no data
-            return {}
+    try:
+        with open(filename, "r") as f:
+            data = json.loads(f.read())
+    except (FileNotFoundError, json.JSONDecodeError):
+        data = {}
 
-    else:  # if file does not exist
-        messagebox.showerror(message="File doesn't exist")
-        return {}
+    return data
 
 def generate_acc_no(accounts):
     ac_no = random.randint(100000, 199999)        # generate random number
