@@ -119,10 +119,10 @@ def start_create(root,save_info,show_open,show_login):
     lebel.grid(row=1,column=0,columnspan=7,pady=(10,10),sticky=(E,W),padx=15)
 
     personal_info=Label(create_account_frame,text="Personal Information",font=("Arial",15,"bold"),fg="#F3F6FA",bg="#1e7ee6",relief="raised",bd=6)
-    personal_info.grid(row=2,column=0,sticky=W,padx=25,pady=(20,10))
+    personal_info.grid(row=2,column=0,sticky=W,padx=50,pady=(20,10))
 
     name_lebel=Label(create_account_frame,text="Full Name ",font=("Arial",12),fg="#F3F6FA",bg="#0554a8",height=1)
-    name_lebel.grid(row=3,column=0,padx=25,pady=10,sticky=(E,W))
+    name_lebel.grid(row=3,column=0,padx=50,pady=10,sticky=(E,W))
     name_entry=Entry(create_account_frame,width=40)
     #name_entry.insert(0,"Nirob Hasan")
     name_entry.grid(row=3,column=1,columnspan=2,sticky=W,ipady=2,pady=10)
@@ -134,7 +134,7 @@ def start_create(root,save_info,show_open,show_login):
     age_entry.grid(row=3,column=4,padx=(20,0),sticky=W,ipady=2,pady=10)
 
     phone_lebel=Label(create_account_frame,text="Phone Number ",font=("Arial",12),fg="#F3F6FA",bg="#0554a8",height=1)
-    phone_lebel.grid(row=4,column=0,padx=25,pady=10,sticky=(E,W))
+    phone_lebel.grid(row=4,column=0,padx=50,pady=10,sticky=(E,W))
     phone_entry=Entry(create_account_frame,width=40)
     #phone_entry.insert(0,"01995240270")
     phone_entry.grid(row=4,column=1,columnspan=2,sticky=W,ipady=2,pady=10)
@@ -148,7 +148,7 @@ def start_create(root,save_info,show_open,show_login):
     var=StringVar()
     var.set("")
     profession_lebel=Label(create_account_frame,text="Profession ",font=("Arial",12),fg="#F3F6FA",bg="#0554a8",height=1)
-    profession_lebel.grid(row=5,column=0,padx=25,pady=10,sticky=(E,W))
+    profession_lebel.grid(row=5,column=0,padx=50,pady=10,sticky=(E,W))
     profession_combobox =ttk.Combobox(create_account_frame,values=["Student","Teacher","Govt.Employee","Private Employee","Doctor","Bussinessman","Freelancer","Other"],textvariable=var,state="readonly",width=25)
     profession_combobox.grid(row=5,column=1,pady=10,sticky=W)
 
@@ -170,24 +170,24 @@ def start_create(root,save_info,show_open,show_login):
 
 
     account_info=Label(create_account_frame,text="Account Information",font=("Arial",15,"bold"),fg="#fafcff",bg="#1e7ee6",relief="raised",bd=6)
-    account_info.grid(row=6,column=0,sticky=W,padx=25,pady=(30,15))
+    account_info.grid(row=6,column=0,sticky=W,padx=50,pady=(30,10))
 
     var1=StringVar()
     var1.set("")
     accounttype_lebel=Label(create_account_frame,text="Account Type ",font=("Arial",12),fg="#F3F6FA",bg="#0554a8",height=1)
-    accounttype_lebel.grid(row=7,column=0,padx=25,pady=10,sticky=(E,W))
+    accounttype_lebel.grid(row=7,column=0,padx=50,pady=10,sticky=(E,W))
     accounttype_combobox =ttk.Combobox(create_account_frame,values=["Savings Account","Current Account","Student Account","Fixed Deposit Account"],textvariable=var1,state="readonly",width=25)
     accounttype_combobox.grid(row=7,column=1,pady=10,sticky=W)
 
     deposit_lebel=Label(create_account_frame,text="Initial Deposit ($)",font=("Arial",12),fg="#F3F6FA",bg="#0554a8",height=1)
-    deposit_lebel.grid(row=8,column=0,padx=25,pady=10,sticky=(E,W))
+    deposit_lebel.grid(row=8,column=0,padx=50,pady=10,sticky=(E,W))
     deposit_entry=Entry(create_account_frame,width=20)
     #deposit_entry.insert(0,"5000")
     deposit_entry.grid(row=8,column=1,columnspan=2,sticky=W,ipady=2,pady=10)
 
 
     security_info=Label(create_account_frame,text="Security Information",font=("Arial",15,"bold"),fg="#F3F6FA",bg="#1e7ee6",relief="raised",bd=6)
-    security_info.grid(row=6,column=3,sticky=W,padx=(20,0),pady=(30,15))
+    security_info.grid(row=6,column=3,sticky=W,padx=(20,0),pady=(30,10))
 
     show_password=BooleanVar(value=False)
     def show_pass():
@@ -221,8 +221,8 @@ def start_create(root,save_info,show_open,show_login):
     submit_button=Button(button_frame,text="Submit",height="1",width="10",font=("Arial",15,"bold"),command=create_account,activebackground="#5c99fa",activeforeground="#F3F6FA",relief="raised",bd=6)
     submit_button.grid(row=0,column=0,padx=10)
     back_button=Button(button_frame,text="Back",width=5,font=("Arial",10,"bold"),command=back_open,activebackground="#5c99fa",activeforeground="#F3F6FA",relief="raised",bd=3)
-    back_button.grid(row=0,column=1,padx=20)
-    button_frame.grid(row=9,column=1,columnspan=3,pady=30)
+    back_button.grid(row=0,column=1,padx=15)
+    button_frame.grid(row=9,column=1,columnspan=3,pady=30,padx=50)
     
 
 

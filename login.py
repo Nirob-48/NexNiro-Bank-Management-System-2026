@@ -82,14 +82,14 @@ def start_login(root,show_open,open_frame):
     
 
     account_number=Label(enter_frame,text="Account Number ",font=("Arial",15,"bold"),fg="#F3F6FA",bg="#2563EB",relief="raised",bd=2)
-    account_number.grid(row=0,column=0,pady=(40,10),padx=(40,10),ipadx=20,sticky=W)
+    account_number.grid(row=0,column=0,pady=(40,10),padx=(55,10),ipadx=20,sticky=W)
     account_entry = Entry(enter_frame,width=30,font=("Arial",12))
     account_entry.grid(row=0,column=1,padx=20,pady=(40,10),sticky=W,ipady=2)
 
     password=Label(enter_frame,text="Password ",font=("Arial",15,"bold"),fg="#F3F6FA",bg="#2563EB",relief="raised",bd=2)
-    password.grid(row=1,column=0,pady=(40,5),padx=(40,10),ipadx=50,sticky=W)
+    password.grid(row=1,column=0,pady=(40,10),padx=(55,10),ipadx=50,sticky=W)
     pass_entry = Entry(enter_frame,width=30,font=("Arial",12),show="*")
-    pass_entry.grid(row=1,column=1,padx=20,pady=(40,0),sticky=W,ipady=2)
+    pass_entry.grid(row=1,column=1,padx=20,pady=(40,10),sticky=W,ipady=2)
 
     show_password=BooleanVar(value=False)
     def show_pass():
@@ -99,16 +99,16 @@ def start_login(root,show_open,open_frame):
             pass_entry.config(show="*")   
 
     show_pass_checkbutton=Checkbutton(enter_frame,bg="#033566",fg="#F3F6FA",activebackground="#033566",activeforeground="#F3F6FA",selectcolor="#0272d4",text="show password",variable=show_password,command=show_pass)
-    show_pass_checkbutton.grid(row=2,column=1,sticky=E,pady=(5,20),padx=(5,30))
+    show_pass_checkbutton.grid(row=2,column=1,sticky=E,pady=(5,20),padx=(10,25))
 
     login_button = Button(login_container,text="Log in",
                           font=("Arial",20,"bold"),width=8,height=1,
                           activebackground="#5c99fa",activeforeground="#F3F6FA",
                           relief="raised",bd=6,command=lambda:read_data(account_entry.get(),pass_entry.get(),root,open_frame,clear_entry))
     
-    login_button.pack(pady=(90,10),padx=(0,65))
+    login_button.pack(pady=(90,10),padx=(75))
     back_button=Button(login_container,text="Back",width=5,font=("Arial",10,"bold"),command=back_open,activebackground="#5c99fa",activeforeground="#F3F6FA",relief="raised",bd=3)
-    back_button.pack(padx=(0,65),pady=5)
+    back_button.pack(padx=(75),pady=5)
 
     return login_frame
 
