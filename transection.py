@@ -16,8 +16,11 @@ def initialize_transection():
     except (FileNotFoundError,json.JSONDecodeError):
             data={}  
             
-    with open("database.json","r") as f:
-        accounts=json.loads(f.read())
+    try:
+        with open("database.json", "r") as f:
+            accounts = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        accounts = {}
 
     for account in accounts:
         found=False

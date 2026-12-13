@@ -41,14 +41,12 @@ def load_account():
     if os.path.exists(filename): 
         try:
             with open(filename, "r") as f:
-                data= json.loads(f.read())
+                return json.loads(f.read())
         except (json.JSONDecodeError):  # if file has no data
-            data={}
-        return data    
-
-    else:  # if file does not exist
-        messagebox.showerror(message="File doesn't exist")
-        return {}
+            with open(filename, "w") as f:
+                json.dump({}, f, indent=4)            
+            return {}
+        
 
 def generate_acc_no(accounts):
     ac_no = random.randint(100000, 199999)        # generate random number

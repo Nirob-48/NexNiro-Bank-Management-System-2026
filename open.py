@@ -1,10 +1,3 @@
-import ctypes
-
-try:
-    ctypes.windll.shcore.SetProcessDpiAwareness(1)
-except:
-    pass
-
 import tkinter as tk
 from tkinter import *
 import main
