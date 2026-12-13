@@ -1,4 +1,3 @@
-import tkinter as tk
 from tkinter import *
 import main
 import create
@@ -42,7 +41,7 @@ logo_lebel.grid(row=0,column=0,padx=30,pady=20,ipadx=15,ipady=10,sticky=NW)
 aboutsection_frame=Frame(open_frame,background="#142D4E")
 about_button=Button(aboutsection_frame,text="About & Contact",width=18,fg="#f5f7fa",bg="#0272d4",activebackground="#0abcf2",font=("Arial",10,"bold"),command=show_about)
 about_button.grid(row=0,column=0,padx=5,pady=5)
-aboutsection_frame.grid(row=0,column=1,padx=(5,5),pady=10,sticky=NE)
+aboutsection_frame.grid(row=0,column=1,padx=(5,15),pady=10,sticky=NE)
 
 text_frame=Frame(open_frame,background="#142D4E")
 headline_label = Label(text_frame,text="Banking Made Smarter",background="#142D4E",fg="#f5f7fa",font=("Georgia",50,"bold"))
@@ -54,9 +53,9 @@ subline_label.grid(row=2,column=0,padx=15,pady=0,ipadx=15,ipady=10,sticky=NW)
 text_frame.grid(row=1,column=0,pady=30,padx=15,sticky=NW)
 
 illustrate_image=PhotoImage(file="banking_photo.png")
-illustrate_image=illustrate_image.subsample(12,12)
+illustrate_image=illustrate_image.subsample(14,13)
 image_label = Label(open_frame,image=illustrate_image)
-image_label.grid(row=1,column=1,rowspan=3,padx=15,pady=15,sticky=NSEW)
+image_label.grid(row=1,column=1,rowspan=3,padx=(15,25),pady=45,sticky=NSEW)
 
 button_frame = Frame(open_frame,background="#142D4E")
 create_button=Button(button_frame,text="Create Account",width=15,font=("Arial",15,"bold"),bg="#0272d4",fg="#f5f7fa",command=show_create,activebackground="#f5f7fa",activeforeground="#080807")

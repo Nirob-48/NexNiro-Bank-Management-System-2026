@@ -46,7 +46,11 @@ def load_account():
             with open(filename, "w") as f:
                 json.dump({}, f, indent=4)            
             return {}
-        
+    else:  # if file does not exist
+        messagebox.showerror(message="File doesn't exist")
+        with open(filename, "w") as f:
+            json.dump({}, f, indent=4)
+        return {}        
 
 def generate_acc_no(accounts):
     ac_no = random.randint(100000, 199999)        # generate random number
