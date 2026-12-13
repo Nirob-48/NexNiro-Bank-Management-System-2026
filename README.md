@@ -60,9 +60,17 @@ python open.py
 
 ## Data Storage
 
-The application uses local JSON files to store account information and transaction records.
+## Data Storage
 
-These files are generated locally and are excluded from the GitHub repository to keep personal account data private.
+NexNiro Bank Management System uses local JSON files to store and manage account and transaction data.
+
+- **`database.json`** – Stores customer account details, login credentials, and account balances.
+- **`transection.json`** – Stores transaction records, including deposits, withdrawals, and money transfers.
+- **Automatic Initialization** – JSON files are automatically created when they do not exist.
+- **Local Storage** – All data is stored locally on the user's computer.
+- **No External Database** – The application does not require MySQL, SQLite, or any external database server.
+
+**Note:** JSON database files are excluded from version control using `.gitignore` to protect user data and prevent personal account information from being published on GitHub.
 
 ## Future Improvements
 
